@@ -42,6 +42,7 @@
 </p>
 
 ## News
+- **Dec. 17, 2026:** 🎉 Multimodal Flow has been accepted to **ICLR 2027**.
 - **Oct. 1, 2026:** 🌐 Our [project page](https://hustvl.github.io/Multimodal-Flow/) is live — an interactive walkthrough of the chunk formulation, the shared flow objective, and the sequences it admits.
 - **Oct. 1, 2026:** 🎉 Our [paper](https://arxiv.org/abs/2609.40362) is now available on arXiv! Check it out to learn more about Multimodal Flow.
 - **Oct. 1, 2026:** We have released the first version of the Multimodal Flow code. Welcome to try it and build on it!
